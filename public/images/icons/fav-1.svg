@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <g id="Group_79711" data-name="Group 79711" transform="translate(5 5)">
+    <g id="Rectangle_24649" data-name="Rectangle 24649" fill="#fff" stroke="#bc1e1e" stroke-width="5">
+      <rect width="54" height="54" rx="15" stroke="none"/>
+      <rect x="-2.5" y="-2.5" width="59" height="59" rx="17.5" fill="none"/>
+    </g>
+    <g id="Group_79586" data-name="Group 79586" transform="translate(15 15)">
+      <rect id="Rectangle_22772" data-name="Rectangle 22772" width="24" height="24" fill="rgba(255,255,255,0)"/>
+      <g id="Group_79712" data-name="Group 79712" transform="translate(2.609 2.664)">
+        <g id="navigation" transform="translate(0)">
+          <g id="Layer_35" data-name="Layer 35">
+            <path id="Path_87993" data-name="Path 87993" d="M22.271,4.009a.764.764,0,0,0-.837-.164l-8.56,3.6L4.193,10.937a.764.764,0,0,0,.054,1.438l6.469,2.054,2.251-2.251a.511.511,0,0,1,.722,0l.359.359a.511.511,0,0,1,0,.722L11.817,15.49l1.977,6.428a.766.766,0,0,0,.693.539h.038a.764.764,0,0,0,.7-.468L22.435,4.845a.765.765,0,0,0-.164-.836Z" transform="translate(-3.714 -3.785)" fill="#787878"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

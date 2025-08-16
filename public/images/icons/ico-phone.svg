@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="54" height="54" viewBox="0 0 54 54">
+  <g id="Group_79642" data-name="Group 79642" transform="translate(-335 -58)">
+    <g id="Rectangle_22747" data-name="Rectangle 22747" transform="translate(335 58)" fill="#bc1e1e" stroke="#fff" stroke-width="3">
+      <rect width="54" height="54" rx="18" stroke="none"/>
+      <rect x="1.5" y="1.5" width="51" height="51" rx="16.5" fill="none"/>
+    </g>
+    <g id="Group_79586" data-name="Group 79586" transform="translate(0 1)">
+      <rect id="Rectangle_22772" data-name="Rectangle 22772" width="24" height="24" transform="translate(351 72)" fill="rgba(255,255,255,0)"/>
+      <g id="Group_79646" data-name="Group 79646" transform="translate(353.5 74.5)">
+        <path id="Call" d="M8.2,15.8C1.3,8.9,2.283,5.741,3.011,4.723c.093-.165,2.4-3.611,4.864-1.589C14,8.179,6.245,7.466,11.389,12.611S15.821,10,20.866,16.125c2.022,2.469-1.425,4.771-1.588,4.864C18.26,21.717,15.1,22.7,8.2,15.8Z" transform="translate(-2.5 -2.5)" fill="#fff" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" fill-rule="evenodd"/>
+      </g>
+    </g>
+  </g>
+</svg>

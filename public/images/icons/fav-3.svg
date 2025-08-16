@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <g id="Group_79711" data-name="Group 79711" transform="translate(5.211 5)">
+    <g id="Rectangle_24650" data-name="Rectangle 24650" transform="translate(-0.211)" fill="#fff" stroke="#bc1e1e" stroke-width="5">
+      <rect width="54" height="54" rx="15" stroke="none"/>
+      <rect x="-2.5" y="-2.5" width="59" height="59" rx="17.5" fill="none"/>
+    </g>
+    <g id="Group_79586" data-name="Group 79586" transform="translate(15 15)">
+      <rect id="Rectangle_22772" data-name="Rectangle 22772" width="24" height="24" transform="translate(-0.212)" fill="rgba(255,255,255,0)"/>
+      <g id="cur_loc" data-name="cur loc" transform="translate(-0.601 -0.39)">
+        <path id="Path_108178" data-name="Path 108178" d="M24.054,11.664h-.965a10.723,10.723,0,0,0-9.973-9.973V.726a.726.726,0,0,0-1.452,0v.965a10.723,10.723,0,0,0-9.973,9.973H.726a.726.726,0,0,0,0,1.452h.965a10.723,10.723,0,0,0,9.973,9.973v.965a.726.726,0,1,0,1.452,0v-.965a10.723,10.723,0,0,0,9.973-9.973h.965a.726.726,0,1,0,0-1.452ZM13.116,21.633v-.912a.726.726,0,1,0-1.452,0v.912a9.287,9.287,0,0,1-8.517-8.517h.912a.726.726,0,0,0,0-1.452H3.147a9.287,9.287,0,0,1,8.517-8.517v.912a.726.726,0,0,0,1.452,0V3.147a9.287,9.287,0,0,1,8.517,8.517h-.912a.726.726,0,1,0,0,1.452h.912A9.287,9.287,0,0,1,13.116,21.633Z" fill="#787878"/>
+        <circle id="Ellipse_2298" data-name="Ellipse 2298" cx="3.614" cy="3.614" r="3.614" transform="translate(8.776 8.776)" fill="#787878"/>
+      </g>
+    </g>
+  </g>
+</svg>
